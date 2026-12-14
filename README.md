@@ -213,34 +213,34 @@ Sunday                   274 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 4 hrs 27 mins       █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
-SQL                      4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
-Other                    3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
-Java                     2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
-Vue                      1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.12 % 
+Markdown                 4 hrs 27 mins       █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
+SQL                      4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
+Other                    3 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
+Java                     2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
+Vue                      1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 12 mins      ███████████████████░░░░░░   77.60 % 
-VS Code                  3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
-Visual Studio            1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+Claude Code              16 hrs 9 mins       ███████████████████░░░░░░   77.53 % 
+VS Code                  3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+Visual Studio            1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
 
 💻 Operating System: 
-WSL                      14 hrs 33 mins      █████████████████░░░░░░░░   69.70 % 
-Windows                  6 hrs 19 mins       ████████░░░░░░░░░░░░░░░░░   30.30 % 
+WSL                      14 hrs 33 mins      █████████████████░░░░░░░░   69.92 % 
+Windows                  6 hrs 15 mins       ████████░░░░░░░░░░░░░░░░░   30.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 56 mins (90.67%)
+⏱ AI Coding Time: 18 hrs 52 mins (90.64%)
 
 ✍️ 7,923 lines written by AI, 8 lines written by hand (99.9% AI-written)
 
-🔤 13,474,444 Input Tokens, 2,982,723 Output Tokens
+🔤 13,380,235 Input Tokens, 2,976,491 Output Tokens
 
-💵 $304.21 Estimated AI Cost This Week
+💵 $303.95 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 268 AI Prompts
+🧠 26 AI Sessions, 268 AI Prompts
 
 Opus                     6,540 lines         ████████████████████░░░░░   80.79 % 
 Fable                    1,555 lines         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
@@ -265,7 +265,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 05:45:33 UTC
+ Last Updated on 14/12/2026 05:21:57 UTC
 <!--END_SECTION:waka-->
 
 <br/>

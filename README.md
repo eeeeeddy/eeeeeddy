@@ -180,9 +180,9 @@ fun_fact:  "I'm a Night 🦉 — 커밋의 40%가 저녁 시간대"
 ## ⏱️ Weekly Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C415%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C420%20hrs%2036%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-651%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-657%20hrs%2031%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-969.00%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -213,43 +213,44 @@ Sunday                   274 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 4 hrs 27 mins       █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
-SQL                      4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
-Other                    3 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
-Java                     2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-Vue                      1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Markdown                 5 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
+Other                    4 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   23.80 % 
+SQL                      3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
+C#                       2 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
+Java                     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 9 mins       ███████████████████░░░░░░   77.53 % 
-VS Code                  3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
-Visual Studio            1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
+Claude Code              16 hrs 21 mins      ███████████████████░░░░░░   77.85 % 
+Visual Studio            3 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+VS Code                  1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
 
 💻 Operating System: 
-WSL                      14 hrs 33 mins      █████████████████░░░░░░░░   69.92 % 
-Windows                  6 hrs 15 mins       ████████░░░░░░░░░░░░░░░░░   30.08 % 
+WSL                      10 hrs 48 mins      █████████████░░░░░░░░░░░░   51.47 % 
+Windows                  10 hrs 11 mins      ████████████░░░░░░░░░░░░░   48.53 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 52 mins (90.64%)
+⏱ AI Coding Time: 18 hrs 20 mins (87.32%)
 
-✍️ 7,923 lines written by AI, 8 lines written by hand (99.9% AI-written)
+✍️ 5,643 lines written by AI, 477 lines written by hand (92.21% AI-written)
 
-🔤 13,380,235 Input Tokens, 2,976,491 Output Tokens
+🔤 14,981,537 Input Tokens, 2,439,632 Output Tokens
 
-💵 $303.95 Estimated AI Cost This Week
+💵 $276.74 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 268 AI Prompts
+🧠 35 AI Sessions, 284 AI Prompts
 
-Opus                     6,540 lines         ████████████████████░░░░░   80.79 % 
-Fable                    1,555 lines         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+Opus                     5,342 lines         ███████████████████████░░   92.69 % 
+Fable                    421 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.9% of written lines came from AI
-📄 Detailed Prompter — average 810 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 0.12% of changed lines were hand-edited
+🤖 AI-Driven — 92.21% of written lines came from AI
+📄 Detailed Prompter — average 801 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 9.32% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -265,7 +266,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 05:21:57 UTC
+ Last Updated on 15/12/2026 11:45:36 UTC
 <!--END_SECTION:waka-->
 
 <br/>

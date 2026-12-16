@@ -180,9 +180,9 @@ fun_fact:  "I'm a Night 🦉 — 커밋의 40%가 저녁 시간대"
 ## ⏱️ Weekly Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C425%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C429%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-662%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-666%20hrs%2056%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-969.00%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -213,44 +213,44 @@ Sunday                   274 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    6 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   26.96 % 
-C#                       5 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   22.37 % 
-Markdown                 5 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   20.07 % 
-SQL                      2 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
-Python                   1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
+Other                    6 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   29.17 % 
+C#                       4 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
+Markdown                 4 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
+SQL                      3 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
+Vue                      1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
 
 🔥 Editors: 
-Claude Code              20 hrs 28 mins      ████████████████████░░░░░   80.79 % 
-Visual Studio            3 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
-VS Code                  1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+Claude Code              18 hrs 10 mins      ███████████████████░░░░░░   77.46 % 
+Visual Studio            3 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
+VS Code                  1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
 
 💻 Operating System: 
-Windows                  16 hrs 23 mins      ████████████████░░░░░░░░░   64.66 % 
-WSL                      8 hrs 57 mins       █████████░░░░░░░░░░░░░░░░   35.34 % 
+Windows                  13 hrs 45 mins      ███████████████░░░░░░░░░░   58.61 % 
+WSL                      9 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   41.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 56 mins (90.5%)
+⏱ AI Coding Time: 20 hrs 45 mins (88.51%)
 
-✍️ 7,005 lines written by AI, 486 lines written by hand (93.51% AI-written)
+✍️ 3,172 lines written by AI, 508 lines written by hand (86.2% AI-written)
 
-🔤 16,326,138 Input Tokens, 3,060,323 Output Tokens
+🔤 13,155,008 Input Tokens, 2,117,787 Output Tokens
 
-💵 $326.26 Estimated AI Cost This Week
+💵 $226.40 Estimated AI Cost This Week
 
-🧠 46 AI Sessions, 408 AI Prompts
+🧠 43 AI Sessions, 377 AI Prompts
 
-Opus                     6,755 lines         ████████████████████████░   94.08 % 
-Fable                    425 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
+Opus                     2,588 lines         ████████████████████░░░░░   78.52 % 
+Fable                    708 lines           █████░░░░░░░░░░░░░░░░░░░░   21.48 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.51% of written lines came from AI
-📄 Detailed Prompter — average 745 characters per prompt
+🤖 AI-Driven — 86.2% of written lines came from AI
+📄 Detailed Prompter — average 567 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 7.72% of changed lines were hand-edited
+🚀 High AI Trust — 15.88% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -266,7 +266,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 07:13:48 UTC
+ Last Updated on 16/12/2026 22:26:26 UTC
 <!--END_SECTION:waka-->
 
 <br/>

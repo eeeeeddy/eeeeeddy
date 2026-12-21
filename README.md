@@ -213,44 +213,43 @@ Sunday                   274 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 6 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
-Other                    4 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-C#                       4 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.11 % 
-SQL                      4 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
-Vue                      2 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+Markdown                 5 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   26.53 % 
+SQL                      3 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+C#                       3 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+Vue                      2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+Other                    2 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
 
 🔥 Editors: 
-Claude Code              20 hrs 34 mins      ███████████████████░░░░░░   76.20 % 
-Visual Studio            3 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
-VS Code                  2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Claude Code              15 hrs 50 mins      ████████████████████░░░░░   78.87 % 
+VS Code                  2 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+Visual Studio            1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
 
 💻 Operating System: 
-WSL                      14 hrs 25 mins      █████████████░░░░░░░░░░░░   53.43 % 
-Windows                  12 hrs 34 mins      ████████████░░░░░░░░░░░░░   46.57 % 
+WSL                      12 hrs 37 mins      ████████████████░░░░░░░░░   62.86 % 
+Windows                  7 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   37.14 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 42 mins (87.78%)
+⏱ AI Coding Time: 18 hrs (89.67%)
 
-✍️ 3,159 lines written by AI, 573 lines written by hand (84.65% AI-written)
+✍️ 2,520 lines written by AI, 90 lines written by hand (96.55% AI-written)
 
-🔤 11,718,590 Input Tokens, 2,320,191 Output Tokens
+🔤 6,889,252 Input Tokens, 1,879,538 Output Tokens
 
-💵 $229.86 Estimated AI Cost This Week
+💵 $162.18 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 410 AI Prompts
+🧠 28 AI Sessions, 306 AI Prompts
 
-Opus                     2,528 lines         ████████████████████░░░░░   78.12 % 
-Fable                    708 lines           █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     2,262 lines         ██████████████████████░░░   88.78 % 
+Fable                    286 lines           ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 84.65% of written lines came from AI
-📄 Detailed Prompter — average 566 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 17.51% of changed lines were hand-edited
+🤖 AI-Driven — 96.55% of written lines came from AI
+📄 Detailed Prompter — average 526 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🚀 High AI Trust — 3.45% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -266,7 +265,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 18:57:58 UTC
+ Last Updated on 21/12/2026 22:17:33 UTC
 <!--END_SECTION:waka-->
 
 <br/>

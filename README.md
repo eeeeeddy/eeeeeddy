@@ -180,9 +180,9 @@ fun_fact:  "I'm a Night 🦉 — 커밋의 40%가 저녁 시간대"
 ## ⏱️ Weekly Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C448%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C454%20hrs%203%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-686%20hrs%2059%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-693%20hrs%2011%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-969.00%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -213,43 +213,43 @@ Sunday                   274 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 5 hrs 36 mins       ████████████░░░░░░░░░░░░░   47.45 % 
-SQL                      2 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
-Other                    1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
-PowerShell               38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
-C#                       36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+Markdown                 6 hrs 59 mins       █████████████░░░░░░░░░░░░   50.75 % 
+Java                     1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+Other                    1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
+SQL                      1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+PowerShell               38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 21 mins      ██████████████████████░░░   87.79 % 
-VS Code                  1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-Visual Studio            13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Claude Code              11 hrs 11 mins      ████████████████████░░░░░   81.22 % 
+VS Code                  2 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
+Visual Studio            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-WSL                      10 hrs 35 mins      ██████████████████████░░░   89.65 % 
-Windows                  1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
+WSL                      13 hrs 46 mins      █████████████████████████   99.99 % 
+Windows                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 27 mins (97.05%)
+⏱ AI Coding Time: 13 hrs 26 mins (97.61%)
 
-✍️ 3,233 lines written by AI, 26 lines written by hand (99.2% AI-written)
+✍️ 3,500 lines written by AI, 111 lines written by hand (96.93% AI-written)
 
-🔤 6,045,909 Input Tokens, 1,879,224 Output Tokens
+🔤 5,413,235 Input Tokens, 1,942,976 Output Tokens
 
-💵 $150.04 Estimated AI Cost This Week
+💵 $174.30 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 184 AI Prompts
+🧠 8 AI Sessions, 207 AI Prompts
 
-Opus                     3,233 lines         █████████████████████████   100.00 % 
+Opus                     3,807 lines         █████████████████████████   100.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.2% of written lines came from AI
-📄 Detailed Prompter — average 1,011 characters per prompt
-🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 0.83% of changed lines were hand-edited
+🤖 AI-Driven — 96.93% of written lines came from AI
+📄 Detailed Prompter — average 719 characters per prompt
+🔁 Iterative Prompter — average 26 prompts per session
+🚀 High AI Trust — 2.88% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -265,7 +265,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 00:00:24 UTC
+ Last Updated on 29/12/2026 21:39:45 UTC
 <!--END_SECTION:waka-->
 
 <br/>
